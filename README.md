@@ -1,6 +1,6 @@
 # FPGA Collision Accelerator (TTA+ / RoboCore on TinyRISC-V)
 
-This folder runs collision detection from RoboGPU (Liu et al., [`../2603.01517v1.pdf`](../2603.01517v1.pdf)) on an **Arty A7-100T** FPGA.
+This folder runs collision detection from [`RoboGPU`](https://arxiv.org/pdf/2603.01517v1) on an **Arty A7-100T** FPGA.
 A TinyRISC-V RV32IM CPU drives a custom collision accelerator (the `NPU` block) through `CUSTOM-0` instructions.
 The accelerator walks a prebuilt environment octree breadth-first and runs a 15-axis OBB-vs-AABB separating-axis test in FP32.
 

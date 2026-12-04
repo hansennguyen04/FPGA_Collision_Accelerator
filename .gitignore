@@ -1,0 +1,15 @@
+build/
+.Xil/
+*.jou
+*.log
+*.pb
+*.str
+xsim.dir/
+*.wdb
+__pycache__/
+hw/srcs/sources_1/bd/MMIO/ipshared/
+*.gen/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
